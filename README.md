@@ -75,6 +75,12 @@ Each card works in any subject; swap the example prompt for your own topic.
 
 - **Accessibility:** allow audio posts and sentence starters ("Today I learned that…").
 
+**Maths example (Grades 7–8, five minutes).** Pin the question “A ₹500 bag has 20% off, then another 10% off the reduced price. How much do you pay?” / “₹500 के बैग पर पहले 20% छूट है। बची हुई कीमत पर फिर 10% छूट है। आप कितने रुपये देंगे?”
+
+- Label the columns **My estimate / मेरा अनुमान**, **My calculation / मेरी गणना**, and **What changed? / क्या बदला?** Ask pairs to put their estimate on paper before looking at anyone else's. Then have them add one calculation and explain what the 10% is taken from. With one shared device, the teacher can post two contrasting, anonymous calculations from paper slips.
+- **Teacher check:** ₹500 → ₹400 → ₹360. If a pair gets ₹350, ask them to mark the amount they used for the second discount. For a follow-up, ask which *single* discount would also save ₹140 on ₹500 (28%).
+- **Optional extension:** [Three Hindi discount problems with worked answers](https://lmo0317.github.io/modumath-probability-lab/hi/successive-discounts.html), made by the ModuMath team in South Korea for learners in India.
+
 ### 2. I see, I think, I wonder
 
 - **Prompt:** pin a video, image or experiment; students respond in three columns: *I see* (observations), *I think* (explanations), *I wonder* (new questions).
